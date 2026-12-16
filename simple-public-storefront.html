@@ -403,7 +403,7 @@
         <div class="wrap footer-in">
           <p class="section-kicker">— Contact</p>
           <h2 class="hand">Order direct</h2>
-          <p class="lede">Checkout runs through Fourthwall — the buy button on each piece takes you there. You can still order direct too: email your piece, color and size, or DM the Instagram, and Declan takes it from there.</p>
+          <p class="lede">Checkout runs through Stripe — the buy button on each piece takes you there. You can still order direct too: email your piece, color and size, or DM the Instagram, and Declan takes it from there.</p>
           <div class="footer-actions">
             <a class="btn-pill solid" href="mailto:simplecastles@gmail.com">
               <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
@@ -447,7 +447,6 @@
       "use strict";
       var CONTACT_EMAIL = "simplecastles@gmail.com";
       var IG_URL = "https://www.instagram.com/simplecastles";
-      var FOURTHWALL_HOME = "https://simplecastles-shop.fourthwall.com";
       var SIZES = ["S", "M", "L", "XL", "2XL"];
       var COLORS = ["Natural", "Gray", "Black"];
 
@@ -481,7 +480,7 @@
             Black: { front: shot("castle-tee-front-black.webp", "Castle monster printed in white ink on a black heavyweight tee, front view") }
           },
           cover: { color: "Natural", view: "front" },
-          shop: { black: "https://simplecastles-shop.fourthwall.com/products/castle-monster-tee-black", whiteGrey: "https://simplecastles-shop.fourthwall.com/products/castle-monster-tee-white-grey" }
+          shop: { black: "https://buy.stripe.com/7sY6oI5JJ33pewug0e6AM2O", whiteGrey: "https://buy.stripe.com/dRmbJ25JJ6fBgECeWa6AM2P" }
         },
         {
           id: "castle-hoodie", name: "CASTLE MONSTER", garment: "HOODIE", price: 75, priceLabel: "$75",
@@ -493,7 +492,7 @@
             Black: { front: shot("castle-hoodie-front-black.webp", "Black pullover hoodie front with the small SIMPLE drips tag in white ink on the chest"), back: shot("castle-hoodie-back-black.webp", "Black pullover hoodie back with the Castle monster printed big in white ink") }
           },
           cover: { color: "Gray", view: "back" },
-          shop: { black: "https://simplecastles-shop.fourthwall.com/products/castle-monster-hoodie-black", whiteGrey: "https://simplecastles-shop.fourthwall.com/products/castle-monster-hoodie-white-grey" }
+          shop: { black: "https://buy.stripe.com/3cI00k0pp1Zlcom5lA6AM2U", whiteGrey: "https://buy.stripe.com/fZueVe9ZZfQb1JI6pE6AM2V" }
         },
         {
           id: "frontback-tee", name: "HOPE CANDLE", garment: "TEE", price: 45, priceLabel: "$45",
@@ -505,7 +504,7 @@
             Black: { front: shot("frontback-tee-front-black.webp", "Black heavyweight tee front with SIMPLE drips lettering in white ink"), back: shot("frontback-tee-back-black.webp", "Black heavyweight tee back with the hope candle in white ink") }
           },
           cover: { color: "Black", view: "front" },
-          shop: { black: "https://simplecastles-shop.fourthwall.com/products/hope-candle-tee-black", whiteGrey: "https://simplecastles-shop.fourthwall.com/products/hope-candle-tee-white-grey" }
+          shop: { black: "https://buy.stripe.com/4gM6oIfkjavR0FE5lA6AM2Q", whiteGrey: "https://buy.stripe.com/4gMbJ23BB1Zl3RQdS66AM2R" }
         },
         {
           id: "frontback-hoodie", name: "HOPE CANDLE", garment: "HOODIE", price: 75, priceLabel: "$75",
@@ -517,7 +516,7 @@
             Black: { front: shot("frontback-hoodie-front-black.webp", "Black pullover hoodie front with SIMPLE drips lettering in white ink"), back: shot("frontback-hoodie-back-black.webp", "Black pullover hoodie back with the hope candle in white ink") }
           },
           cover: { color: "Natural", view: "back" },
-          shop: { black: "https://simplecastles-shop.fourthwall.com/products/hope-candle-hoodie-black", whiteGrey: "https://simplecastles-shop.fourthwall.com/products/hope-candle-hoodie-white-grey" }
+          shop: { black: "https://buy.stripe.com/28E9AU3BBeM71JI9BQ6AM2W", whiteGrey: "https://buy.stripe.com/bJe8wQfkjcDZcom9BQ6AM2X" }
         },
         {
           id: "bindle-tee", name: "BINDLE", garment: "TEE", price: 45, priceLabel: "$45",
@@ -529,7 +528,7 @@
             Black: { front: shot("bindle-tee-front-black.webp", "Black heavyweight tee front with SIMPLE drips lettering in white ink"), back: shot("bindle-tee-back-black.webp", "Black heavyweight tee back with the bindle character in white ink") }
           },
           cover: { color: "Gray", view: "back" },
-          shop: { black: "https://simplecastles-shop.fourthwall.com/products/bindle-tee-black", whiteGrey: "https://simplecastles-shop.fourthwall.com/products/bindle-tee-white-grey" }
+          shop: { black: "https://buy.stripe.com/4gM6oI0pp0VhageaFU6AM2S", whiteGrey: "https://buy.stripe.com/aFa6oIgon7jF5ZY4hw6AM2T" }
         },
         {
           id: "bindle-hoodie", name: "BINDLE", garment: "HOODIE", price: 75, priceLabel: "$75",
@@ -541,7 +540,7 @@
             Black: { front: shot("bindle-hoodie-front-black.webp", "Black pullover hoodie front with SIMPLE drips lettering in white ink"), back: shot("bindle-hoodie-back-black.webp", "Black pullover hoodie back with the bindle character in white ink") }
           },
           cover: { color: "Black", view: "back" },
-          shop: { black: "https://simplecastles-shop.fourthwall.com/products/bindle-hoodie-black", whiteGrey: "https://simplecastles-shop.fourthwall.com/products/bindle-hoodie-white-grey" }
+          shop: { black: "https://buy.stripe.com/3cIfZi6NNfQbfAyg0e6AM2Y", whiteGrey: "https://buy.stripe.com/8x23cw2xxeM7comdS66AM2Z" }
         }
       ];
 
@@ -642,8 +641,8 @@
       document.getElementById("popupSkip").addEventListener("click", enterStore);
 
       /* ---------------- Email forms ----------------
-         Static build: no server to save to, so a valid submit opens the
-         Fourthwall storefront (his mailing list lives there) in a new tab. */
+         Static build: no server to save to, so a valid submit simply
+         confirms "you're on the list" in place — no external redirect. */
       function wireEmailForm(form) {
         var source = form.getAttribute("data-email-form");
         var input = form.querySelector(".email-input");
@@ -658,11 +657,10 @@
             return;
           }
           error.hidden = true;
-          window.open(FOURTHWALL_HOME, "_blank", "noopener");
           form.innerHTML =
             '<div class="email-done fade-up" role="status">' +
             '<p class="done-title hand">you\'re on the list</p>' +
-            '<p class="done-sub">Finish signing up on the Fourthwall page that just opened — your 10% off is waiting there.</p>' +
+            '<p class="done-sub">Your 10% off is locked in — mention your email when you order.</p>' +
             "</div>";
           if (source === "popup") window.setTimeout(enterStore, 1600);
         });
@@ -783,10 +781,10 @@
                 '<div class="sizes" role="group" aria-label="Choose a size">' + sizeBtns + "</div>" +
                 '<p class="size-error" id="sizeError" role="alert" hidden></p>' +
                 '<div class="buy-stack">' +
-                  '<a class="buy-btn solid" href="' + buyUrl + '" target="_blank" rel="noreferrer" aria-label="Buy the ' + esc(product.name) + " " + product.garment.toLowerCase() + " in " + sel.color + ' on Fourthwall">' + icons("bag") + " Buy now — " + product.priceLabel + "</a>" +
+                  '<a class="buy-btn solid" href="' + buyUrl + '" target="_blank" rel="noreferrer" aria-label="Buy the ' + esc(product.name) + " " + product.garment.toLowerCase() + " in " + sel.color + ' on Stripe">' + icons("bag") + " Buy now — " + product.priceLabel + "</a>" +
                   '<a class="buy-btn outline" href="#" id="ppEmail">' + icons("mail") + " Order by email</a>" +
                   '<a class="buy-btn outline" href="' + IG_URL + '" target="_blank" rel="noreferrer">' + icons("ig") + " DM @simplecastles</a>" +
-                  '<p class="buy-note">Checkout runs through Fourthwall — pick your size there. The ' + sel.color + " colorway opens on its own listing. Or order direct: email " + CONTACT_EMAIL + " or DM @simplecastles.</p>" +
+                  '<p class="buy-note">Checkout runs through Stripe — pick your size there. The ' + sel.color + " colorway opens on its own link. Or order direct: email " + CONTACT_EMAIL + " or DM @simplecastles.</p>" +
                 "</div>" +
                 '<ul class="trust-list">' +
                   "<li>" + icons("pen") + " Every design drawn by hand — no AI, no clip art</li>" +
